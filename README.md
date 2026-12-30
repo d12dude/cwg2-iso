@@ -1,8 +1,8 @@
 # Civil War Generals 2 setup for Windows 11
 
-A small setup program that installs Civil War Generals 2 on a Windows 11 PC from **your own CD or ISO file**.
+A small setup program that installs Civil War Generals 2 on a Windows 11 PC from **an ISO file or your own CD**.
 
-**The game is not included.** You need your own Civil War Generals 2 CD, or an ISO file.
+**The game is not included.** You need an ISO file (linked below) or your own Civil War Generals 2 CD.
 
 ### [Download CWG2 CD Setup.exe](https://github.com/d12dude/cwg2-iso/raw/main/CWG2%20CD%20Setup.exe)
 ### [Download CWG2 ISO](https://archive.org/download/CivilWarGenerals2Version1.0.4ImpressionsGamesSierraOn-Line2000/Cwg2.iso)
